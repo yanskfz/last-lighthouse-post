@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Lighthouse Post — a point-and-click tale</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage" aria-label="The Last Lighthouse Post, a point and click adventure">
+  <section id="scene" aria-label="Game scene"></section>
+  <div id="vignette"></div>
+  <header id="title-card">
+    <p class="kicker">A point-and-click tale in one tide</p>
+    <h1>The Last<br>Lighthouse Post</h1>
+    <p id="objective">Deliver the dawn letter before the tide turns.</p>
+  </header>
+  <nav id="tools" aria-label="Game tools">
+    <button id="hint-btn" type="button">💡 Hint <kbd>H</kbd></button>
+    <button id="journal-btn" type="button">📓 Journal</button>
+    <button id="sound-btn" type="button" aria-pressed="true">♪ Sound</button>
+    <button id="restart-btn" type="button">↺ Restart</button>
+  </nav>
+  <div id="hotspots"></div>
+  <div id="actors"></div>
+  <div id="tooltip" role="status"></div>
+  <section id="dialogue" aria-live="polite">
+    <div id="speaker">Mara</div>
+    <p id="line">One letter, one lighthouse, and a tide that will not wait.</p>
+    <div id="choices"></div>
+    <button id="next-btn" type="button">Continue ▸</button>
+  </section>
+  <footer id="inventory-bar">
+    <div id="verbs" role="group" aria-label="Verbs">
+      <button data-verb="use" class="verb active" type="button">✋ Use</button>
+      <button data-verb="look" class="verb" type="button">👁 Look</button>
+      <button data-verb="talk" class="verb" type="button">💬 Talk</button>
+    </div>
+    <div id="inventory" aria-label="Inventory"></div>
+    <p id="selected-label">Click a glowing place, or pick an object to use it.</p>
+  </footer>
+  <section id="journal" hidden>
+    <h2>Mara's journal</h2>
+    <div id="journal-entries"></div>
+    <button id="journal-close" type="button">Close journal</button>
+  </section>
+  <section id="ending" hidden>
+    <p class="kicker">The tide turns</p>
+    <h2>Delivered before dawn.</h2>
+    <p id="ending-text"></p>
+    <p id="ending-stats"></p>
+    <button id="play-again" type="button">Play again</button>
+  </section>
+</main>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
